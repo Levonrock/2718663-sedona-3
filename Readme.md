@@ -1,7 +1,7 @@
 # Личный проект «Седона»
 
-* Студент: [Неопознанный енот](https://up.htmlacademy.ru/htmlcss-individual/3/user/2718663).
-* Наставник: `Неизвестно`.
+* Студент: Лёва (https://up.htmlacademy.ru/htmlcss-individual/3/user/2718663).
+* Наставник: Екатерина Комнатная.
 
 ---
 
